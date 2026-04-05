@@ -7,9 +7,15 @@
     <title>Document</title>
 </head>
 <body>
-    @if (session('success'))
-        <p>{{ session('error') }}</p>
+    <style>
+        body {
+            background-color: rgb(121, 121, 121)
+        }
+    </style>
+    @if ($mensagem = Session::get('success'))
+        <p>{{ $mensagem }}</p>
     @endif
+
     <header>
         <h1>Home</h1>
         <p>Welcome, {{ $user->name }}</p>

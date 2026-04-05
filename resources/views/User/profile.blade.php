@@ -7,7 +7,6 @@
     <title>Document</title>
 </head>
 <body>
-    
     <form action="{{ route('store.Profile', ['id' => $user->id]) }}" method="POST">
         @csrf
         @method("PUT")
