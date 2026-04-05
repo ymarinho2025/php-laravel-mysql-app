@@ -15,9 +15,9 @@ Route::get('/teste', function () {
     return view('welcome');
 });
 
-Route::get('/login', [App\Http\Controllers\Auth\ShowLogin::class, 'showLogin'])-> name('show.Login');
+Route::get('/login', [App\Http\Controllers\Auth\ShowLogin::class, 'showLogin'])-> name('login');
 Route::post('/login', [App\Http\Controllers\Auth\StoreLogin::class, 'storeLogin'])-> name('store.Login');
-Route::get('/register', [App\Http\Controllers\Auth\ShowRegister::class, 'showRegister'])-> name('show.Register');
+Route::get('/register', [App\Http\Controllers\Auth\ShowRegister::class, 'showRegister'])-> name('register');
 Route::post('/register', [App\Http\Controllers\Auth\StoreRegister::class, 'storeRegister'])-> name('store.Register');
 Route::get('/logout', [App\Http\Controllers\Auth\LogoutController::class, 'logout'])-> name('logout');
 Route::get('/', [App\Http\Controllers\HomeController::class, 'index'])-> middleware('auth')-> name('home');

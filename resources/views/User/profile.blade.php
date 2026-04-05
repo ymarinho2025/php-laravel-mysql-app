@@ -12,7 +12,6 @@
         @method("PUT")
         <input type="text" name="name" id="name" placeholder="Name">
         <input type="text" name="email" id="email" placeholder="Email">
-        <input type="password" name="password" id="password" placeholder="Password">
         <button type="submit">Update Profile</button>
     </form>
 

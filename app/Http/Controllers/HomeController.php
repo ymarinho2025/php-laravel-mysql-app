@@ -11,11 +11,12 @@ class HomeController extends Controller
     public function index()
     {
         if (!Auth::check()) {
-            return redirect()->intended('/login');
+            return redirect()->route('login');
         }
         
         $allUsers = User::all();
         $user = Auth::user();
         return view('home', compact('allUsers', 'user'));
+
     }
 }

@@ -9,7 +9,12 @@ class ShowProfileController extends Controller
 {
     public function showProfile()
     {
-        $user = Auth::user();
-        return view('User.profile', compact('user'));
+        if (!Auth::check()) {
+        return redirect()->route('login');
+    }
+
+    $user = Auth::user();
+
+    return view('User.profile', compact('user'));
     }
 }

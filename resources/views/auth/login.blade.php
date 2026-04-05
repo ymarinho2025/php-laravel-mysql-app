@@ -13,6 +13,6 @@
         <input type="password" name="password" id="password" placeholder="Password">
         <button type="submit">Login</button>
     </form>
-    <a href="{{ route('show.Register') }}">Register</a>
+    <a href="{{ route('register') }}">Register</a>
 </body>
 </html>
